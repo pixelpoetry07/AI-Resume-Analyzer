@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Sora', sans-serif;
+  --font-body: 'Outfit', sans-serif;
+
+  --color-ink: #0b1120;
+  --color-teal: #14b8a6;
+  --color-amber: #f59e0b;
+  --color-violet: #8b5cf6;
+}
+
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #f1f3f9;
+  --border: #e3e7f0;
+  --text: #0f172a;
+  --muted: #64748b;
+  --accent: #0d9488;
+  --accent-soft: #ccfbf1;
+}
+
+.dark {
+  --bg: #070b16;
+  --surface: #0e1424;
+  --surface-2: #131b2e;
+  --border: #1f2a42;
+  --text: #e8edf7;
+  --muted: #8da2c0;
+  --accent: #2dd4bf;
+  --accent-soft: #0f3b36;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  transition: background .3s ease, color .3s ease;
+}
+
+.font-display { font-family: var(--font-display); }
+
+.surface { background: var(--surface); border: 1px solid var(--border); }
+.surface-2 { background: var(--surface-2); }
+.text-muted { color: var(--muted); }
+.border-app { border-color: var(--border); }
+.bg-app { background: var(--bg); }
+.bg-surface { background: var(--surface); }
+.bg-surface-2 { background: var(--surface-2); }
+.text-app { color: var(--text); }
+.accent { color: var(--accent); }
+.bg-accent { background: var(--accent); }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.glow-teal { box-shadow: 0 0 0 1px rgba(45,212,191,.25), 0 18px 50px -20px rgba(45,212,191,.45); }
+
+.grid-bg {
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(45,212,191,.10), transparent 45%),
+    radial-gradient(circle at 85% 25%, rgba(139,92,246,.10), transparent 45%),
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+  background-position: 0 0, 0 0, -1px -1px, -1px -1px;
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+input, textarea, select { font-family: var(--font-body); }
+
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.animate-floaty { animation: floaty 5s ease-in-out infinite; }
