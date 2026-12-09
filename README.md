@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -72,6 +73,9 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# AI-Resume-Analyzer
+>>>>>>> 7b54b1f6826b2b6e15a052f9b7e0d8e58bbaea5b
 =======
 # AI-Resume-Analyzer
 >>>>>>> 7b54b1f6826b2b6e15a052f9b7e0d8e58bbaea5b
